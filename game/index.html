@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Tidebound Archipelago — an open-world sailing adventure</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%93%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Tidebound Archipelago is a fully offline open-world sailing game. Captain a little brig across a hand-drawn procedural sea chart larger than the screen: Port Haven, Emberfall volcano, Frostveil snow island, Bamboo Hollow, Dunehaven desert and the glowing Mushroom Shoals. Light all five lighthouses, gather eight star shells, slip through the storm ring, then race home to Port Haven for your captain's rating. WASD or arrows to sail, Shift to boost, E to light a lighthouse, R to restart, touch joystick on mobile. Day turns to night, lighthouse beams sweep the water, reefs bite, buoys mark the safe channels, and the minimap always pulses on your next objective.">
+<style>
+  html,body{margin:0;padding:0;height:100%;background:#06283d;overflow:hidden}
+  #sea{display:block;width:100vw;height:100vh;touch-action:none;cursor:crosshair}
+  #fallback{color:#dff3ff;font-family:Georgia,serif;padding:2rem}
+</style>
+</head>
+<body>
+<canvas id="sea" aria-label="Tidebound Archipelago game canvas"></canvas>
+<noscript><p id="fallback">Tidebound Archipelago needs JavaScript: you sail a brig around six islands, light five lighthouses, collect star shells, cross a storm ring and return to port.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
